@@ -1,0 +1,18 @@
+/* File: src/App.css */
+.App {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #f5f7fa;
+  min-height: 100vh;
+  padding: 20px;
+}
+
+/* Remove the default styles that might conflict */
+#root {
+  max-width: 100%;
+  margin: 0;
+  padding: 0;
+}
+
+.logo, .card, .read-the-docs {
+  display: none;
+}

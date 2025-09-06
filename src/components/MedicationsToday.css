@@ -1,0 +1,39 @@
+/* File: src/components/MedicationsToday.css */
+.medications-today {
+  background: white;
+  border-radius: 12px;
+  padding: 20px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+  text-align: center;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.medications-today h2 {
+  color: #2c3e50;
+  font-size: 16px;
+  margin-bottom: 12px;
+  font-weight: 600;
+}
+
+.medications-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.medications-count {
+  font-size: 28px;
+  font-weight: 700;
+  color: #3498db;
+  margin-bottom: 8px;
+}
+
+.medications-status {
+  color: #27ae60;
+  margin: 0;
+  font-weight: 500;
+  font-size: 14px;
+}

@@ -1,0 +1,42 @@
+/* File: src/components/ActionRequired.css */
+.action-required {
+  background: white;
+  border-radius: 12px;
+  padding: 20px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+}
+
+.action-required h2 {
+  color: #2c3e50;
+  font-size: 18px;
+  margin-bottom: 16px;
+  font-weight: 600;
+}
+
+.action-card {
+  background: #fff4e6;
+  border-left: 4px solid #ffa94d;
+  padding: 16px;
+  border-radius: 8px;
+}
+
+.action-card p {
+  margin: 0 0 12px 0;
+  color: #2c3e50;
+  font-weight: 500;
+}
+
+.action-button {
+  background: #3498db;
+  color: white;
+  border: none;
+  padding: 8px 16px;
+  border-radius: 6px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+.action-button:hover {
+  background: #2980b9;
+}
